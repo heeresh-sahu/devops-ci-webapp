@@ -1,0 +1,16 @@
+{
+  "name": "devops-ci-webapp",
+  "version": "1.0.0",
+  "description": "A small web application with automated CI testing using GitHub Actions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  }
+}
