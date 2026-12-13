@@ -5,9 +5,7 @@ WORKDIR /app
 
 COPY package*.json ./
 
-RUN npm ci --omit=dev --no-audit --no-fund \
-    --proxy=http://http.docker.internal:3128 \
-    --https-proxy=http://http.docker.internal:3128
+RUN npm ci --omit=dev --no-audit --no-fund
 
 COPY app.js server.js ./
 
